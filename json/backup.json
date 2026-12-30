@@ -1005,7 +1005,7 @@
         "adaptations": "65",
         "translations": "28",
         "influence": "9 / 10",
-        "image": ""
+        "image": "img/fuertes.jpeg"
       },
       {
         "id": "12-2",
@@ -1019,7 +1019,7 @@
         "adaptations": "12",
         "translations": "35",
         "influence": "9 / 10",
-        "image": ""
+        "image": "img/guillen.jpeg"
       },
       {
         "id": "12-3",
@@ -1033,7 +1033,7 @@
         "adaptations": "15",
         "translations": "30",
         "influence": "9 / 10",
-        "image": ""
+        "image": "img/alonso.jpeg"
       },
       {
         "id": "12-4",
@@ -1047,7 +1047,7 @@
         "adaptations": "15",
         "translations": "26",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/diego.jpeg"
       },
       {
         "id": "12-5",
@@ -1061,7 +1061,7 @@
         "adaptations": "25",
         "translations": "22",
         "influence": "9.5 / 10",
-        "image": ""
+        "image": "img/biedma.jpeg"
       },
       {
         "id": "12-6",
@@ -1075,7 +1075,7 @@
         "adaptations": "18",
         "translations": "25",
         "influence": "9 / 10",
-        "image": ""
+        "image": "img/hierro.jpeg"
       }
     ]
   },
@@ -1095,7 +1095,7 @@
         "adaptations": "62",
         "translations": "85",
         "influence": "10 / 10",
-        "image": ""
+        "image": "img/borges.jpeg"
       },
       {
         "id": "13-2",
@@ -1109,7 +1109,7 @@
         "adaptations": "38",
         "translations": "46",
         "influence": "9.5 / 10",
-        "image": ""
+        "image": "img/cortazar.jpeg"
       },
       {
         "id": "13-3",
@@ -1123,7 +1123,7 @@
         "adaptations": "15",
         "translations": "20",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/ferlosio.jpeg"
       },
       {
         "id": "13-4",
@@ -1137,7 +1137,7 @@
         "adaptations": "14",
         "translations": "28",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/montero.jpeg"
       },
       {
         "id": "13-5",
@@ -1151,7 +1151,7 @@
         "adaptations": "15",
         "translations": "22",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/sampedro.jpeg"
       },
       {
         "id": "13-6",
@@ -1165,7 +1165,7 @@
         "adaptations": "22",
         "translations": "18",
         "influence": "8 / 10",
-        "image": ""
+        "image": "img/cunqueiro.jpeg"
       }
     ]
   },
@@ -1185,7 +1185,7 @@
         "adaptations": "12",
         "translations": "20",
         "influence": "9 / 10",
-        "image": ""
+        "image": "img/gomez_de_la_serna.jpeg"
       },
       {
         "id": "14-2",
@@ -1199,7 +1199,7 @@
         "adaptations": "45",
         "translations": "12",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/arniches.jpeg"
       },
       {
         "id": "14-3",
@@ -1213,7 +1213,7 @@
         "adaptations": "14",
         "translations": "16",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/machado_m.jpeg"
       },
       {
         "id": "14-4",
@@ -1227,7 +1227,7 @@
         "adaptations": "5",
         "translations": "6",
         "influence": "7.5 / 10",
-        "image": ""
+        "image": "img/gabriel_y_galan.jpeg"
       },
       {
         "id": "14-5",
@@ -1241,7 +1241,7 @@
         "adaptations": "6",
         "translations": "14",
         "influence": "8.5 / 10",
-        "image": ""
+        "image": "img/leon_felipe.jpeg"
       },
       {
         "id": "14-6",
@@ -1255,7 +1255,7 @@
         "adaptations": "4",
         "translations": "24",
         "influence": "9.5 / 10",
-        "image": ""
+        "image": "img/zambrano.jpeg"
       }
     ]
   }
